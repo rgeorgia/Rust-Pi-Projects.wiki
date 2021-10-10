@@ -37,7 +37,10 @@ I noticed that when the program was running and I hit control c, if the light wa
 
 ## Percolator
 
-- Add "list pin" option
+- Add "list pins" option
+  - This may break the "do one thing and one thing well" rule. Since I am probably **not** doing it well, then I may be exempt.
+  - Maybe make a list_pins application
+
 - Add blink more than one light
 - Wicked Advanced
   - add threaded blinking of several lights
