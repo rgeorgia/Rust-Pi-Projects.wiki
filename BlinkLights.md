@@ -46,7 +46,7 @@ I noticed that when the program was running and I hit control c, if the light wa
   - add threaded blinking of several lights
 
 **NOTE**:
-I tried to use crate rust_gpiozero with FreeBSD and NetBSD, but I got build errors. I tried gpio-cdev with FreeBSD and NetBSD. 
-Both cargo check and cargo build worked, but running the compiled program returned and error. I **just** wanted to learn Rust
- on the rpi3, so I install Ubuntu. Now, everything works! Including rustup!
+I tried to use crate [rust_gpiozero](https://crates.io/crates/rust_gpiozero) with FreeBSD and NetBSD, but I got build errors. I tried [gpio-cdev](https://crates.io/crates/gpio-cdev) with FreeBSD and NetBSD. Don't get me wrong, I still love [FreeBSD](https://www.freebsd.org/) and [NetBSD](https://www.netbsd.org/). Check out [NetBSD Arm Bootable Images](http://www.armbsd.org/arm/) 
 
+Both cargo check and cargo build worked, but running the compiled program returned and error. I **just** wanted to learn Rust
+ on the rpi3, so I install Ubuntu. Now, everything works! Including rustup! Now I can start lurn'n me some Rust.
