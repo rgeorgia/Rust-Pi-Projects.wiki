@@ -26,7 +26,7 @@ DISTRIB_DESCRIPTION="Ubuntu 21.04"
 I noticed that when the program was running and I hit control c, if the light was on, it stayed on. I was like, "Dude, now you have to time the exit when the light's off."
 
 
-### Add some CLI arguments
+### Step Three - Add some CLI arguments
 
 
 - [ ] Accept cli input for how many times to blink light. Limit 1 to 100. 
