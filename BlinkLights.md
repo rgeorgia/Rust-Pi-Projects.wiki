@@ -23,15 +23,19 @@ DISTRIB_DESCRIPTION="Ubuntu 21.04"
 
 - [ ] Catch control C (^c) and make sure the light is off before program exits
 
-I noticed that when the program was running and I hit control c, if the light was on, it stayed on. I was like, "Dude, now you have to time the exit when the lights off."
+I noticed that when the program was running and I hit control c, if the light was on, it stayed on. I was like, "Dude, now you have to time the exit when the light's off."
 
 
-- [ ] Loop turning light on, wait, turning light off. 
-  - Hard code pin and timer.
-  - Accept cli input for how many times to blink light. Limit 1 to 100. 
-  
-- [ ] Loop turning light on, wait, turning light off. Hard code pin .  Accept cli input for how many times to blink light. Limit 1 to 100. Accept cli input for delay in seconds. Limit 1 to 5 seconds.
+### Add some CLI arguments
 
+
+- [ ] Accept cli input for how many times to blink light. Limit 1 to 100. 
+  - Limit 1 to 100. 
+- [ ] Accept cli input for delay in seconds.
+  - Limit 1 to 5 seconds.
+
+
+**NOTE**:
 I tried to use crate rust_gpiozero with FreeBSD and NetBSD, but I got build errors. I tried gpio-cdev with FreeBSD and NetBSD. 
 Both cargo check and cargo build worked, but running the compiled program returned and error. I **just** wanted to learn Rust
  on the rpi3, so I install Ubuntu. Now, everything works! Including rustup!
