@@ -21,9 +21,11 @@ DISTRIB_DESCRIPTION="Ubuntu 21.04"
 
 ## Step Two - Exit, lights off!
 
-- [ ] Catch control C (^c) and make sure the light is off before program exits
+- [X] Catch control C (^c) and make sure the light is off before program exits
 
-I noticed that when the program was running and I hit control c, if the light was on, it stayed on. I was like, "Dude, now you have to time the exit when the light's off."
+I noticed that when the program was running, and I hit control c, if the light was on, it stayed on. I was like, "Dude, now you have to time the exit when the light's off."
+
+**Note**: Catching a control C (SIGINT) is SO much harder and way less intuitive than in Python. Thanks to Tal and his article [Handling Unix Kill Signals in Rust](https://dev.to/talzvon/handling-unix-kill-signals-in-rust-55g6), I was able to get it done. 
 
 
 ## Step Three - Add some CLI arguments
