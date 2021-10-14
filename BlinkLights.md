@@ -34,7 +34,7 @@ I noticed that when the program was running, and I hit control c, if the light w
 - [ ] Accept cli input for how many times to blink light. Limit 1 to 100. 
   - Limit 1 to 100. 
 - [ ] Accept cli input for delay in seconds.
-  - Limit 1 to 5 seconds.
+  - Limit 1 to 10 seconds.
 
 
 ## Percolator
