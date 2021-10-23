@@ -1,4 +1,4 @@
-# Blinking Lights
+# Simple Blink
 
 Simple, 'get your feet on the ground' project to blink lights using rust and rpi3 gpio interface.
 Using Ubuntu as an OS. 
